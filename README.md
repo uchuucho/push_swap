@@ -151,6 +151,14 @@ Each pass routes elements with a `0` in the current bit position to `b` (leaving
 
 ---
 
+## Team
+
+| Login | Contributions |
+|-------|--------------|
+| `alehiany` | Algorithms, ranks, error handling and checker bonus |
+| `wmezgoli` | Parsing, push-swap operations and Makefile  |
+
+
 ## Resources
 
 ### References
